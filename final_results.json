@@ -1,0 +1,25 @@
+{
+  "tft_metrics": {
+    "mae": 0.8584279417991638,
+    "rmse": 1.0257086753845215,
+    "mape": 98.72390747070312
+  },
+  "baseline_metrics": {
+    "naive_mae": 1.1418215255777349,
+    "naive_rmse": 1.4357403102516473,
+    "ma_mae": 1.022081324496479,
+    "ma_rmse": 1.2579747437794788
+  },
+  "improvement": {
+    "mae_improvement": 24.81942908154412,
+    "rmse_improvement": 28.55889967979363
+  },
+  "attention_analysis": {
+    "has_attention_weights": true,
+    "attention_shape": [
+      1,
+      168,
+      168
+    ]
+  }
+}
